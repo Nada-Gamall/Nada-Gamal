@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Personal portfolio - Data Scientist" />
+    <title>Portfolio | Data Scientist</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Loading overlay -->
+    <div class="loader" id="loader">
+      <div class="loader__card" role="status" aria-live="polite">
+        <div class="loader__ring" aria-hidden="true"></div>
+        <div class="loader__text">Loading portfolio…</div>
+      </div>
+    </div>
+
+    <!-- Accessibility: skip repetitive navigation -->
+    <a class="skip-link" href="#home">Skip to content</a>
+
+    <!-- Navbar -->
+    <header class="header" id="top">
+      <nav class="nav container" aria-label="Primary">
+        <a class="brand" href="#home" aria-label="Go to Home">
+          <span class="brand__dot" aria-hidden="true"></span>
+          <span class="brand__text">Portfolio</span>
+        </a>
+
+        <button
+          class="icon-btn nav__toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span class="hamburger" aria-hidden="true"></span>
+        </button>
+
+        <div class="nav__menu" id="navMenu">
+          <ul class="nav__links" id="navLinks">
+            <li><a class="nav__link" href="#home" data-section="home">Home</a></li>
+            <li><a class="nav__link" href="#about" data-section="about">About</a></li>
+            <li>
+              <a class="nav__link" href="#education" data-section="education">Education</a>
+            </li>
+            <li>
+              <a class="nav__link" href="#projects" data-section="projects">Projects</a>
+            </li>
+            <li>
+              <a class="nav__link" href="#feedback" data-section="feedback">Feedback</a>
+            </li>
+            <li>
+              <a class="nav__link" href="#services" data-section="services">Services</a>
+            </li>
+            <li><a class="nav__link" href="#skills" data-section="skills">Skills</a></li>
+            <li>
+              <a class="nav__link" href="#contact" data-section="contact">Contact</a>
+            </li>
+          </ul>
+
+          <div class="nav__actions">
+            <button
+              class="icon-btn"
+              id="themeToggle"
+              type="button"
+              aria-label="Toggle dark or light mode"
+            >
+              <span class="icon" id="themeIcon" aria-hidden="true">☾</span>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 1. Home -->
+      <section class="section hero" id="home" data-reveal>
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <p class="badge">Available for opportunities</p>
+            <h1 class="hero__title">
+              Hi, I’m <span class="accent">Nada</span>
+              <br />
+              <span class="hero__typing">
+                <span class="sr-only">Data Scientist</span>
+                <span aria-hidden="true">
+                  <span class="typing" id="typingText"></span>
+                  <span class="typing__cursor" aria-hidden="true"></span>
+                </span>
+              </span>
+            </h1>
+            <p class="hero__subtitle">
+              Building AI solutions—from messy data to real-world impact—through strong
+              engineering, clear storytelling, and collaborative delivery.
+            </p>
+
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="assets\Nada_Gamal_Resume.pdf" download>Download CV</a>
+              <a class="btn btn--ghost" href="#projects">Projects</a>
+            </div>
+
+            <div class="hero__stats" aria-label="Highlights">
+              <div class="stat-card" data-tilt>
+                <div class="stat-card__value">ML</div>
+                <div class="stat-card__label">Modeling & Deployment</div>
+              </div>
+              <div class="stat-card" data-tilt>
+                <div class="stat-card__value">NLP</div>
+                <div class="stat-card__label">Language Understanding</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero__media" data-reveal>
+            <div class="profile">
+              <div class="profile__ring" aria-hidden="true"></div>
+              <img
+                class="profile__img"
+                src="assets/profile.jpeg"
+                alt="Profile portrait placeholder"
+                loading="lazy"
+              />
+              <div class="profile__glow" aria-hidden="true"></div>
+            </div>
+            <div class="hero__hint" aria-hidden="true">
+              <span class="dot"></span> Scroll to explore
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About -->
+      <section class="section" id="about" data-reveal>
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">About Me</h2>
+            <p class="section__kicker">A story-driven approach to data science.</p>
+          </div>
+
+          <div class="card prose">
+            <p>
+              Every great story begins with chaos—and mine starts with messy, unstructured data.
+              I’m a data scientist who learned early that real value doesn’t lie in clean datasets
+              handed to you on a silver platter; it lies deep inside the noise, the missing values,
+              and the messy edges of reality.
+            </p>
+            <p>
+              My journey began with data cleaning and preprocessing. Not glamorous—but essential.
+              Armed with Python, SQL, and cloud platforms, I turned raw, broken logs into
+              structured stories. Step by step, I built predictive models that didn’t just fit
+              numbers—they solved real business problems.
+            </p>
+            <p>
+              As I grew, so did the complexity. I started building and deploying machine learning
+              models, diving into deep learning architectures, and scaling AI solutions with big
+              data technologies. I worked on projects that felt impossible at first: predicting
+              customer behavior, understanding human language with NLP, building recommendation
+              systems that felt personal, and forecasting time series where every second mattered.
+            </p>
+            <p>
+              But the real turning point? Collaboration. I learned that data alone doesn’t change
+              businesses—people do. So I started working closely with cross-functional teams,
+              translating complex algorithms into strategic assets. I stopped saying “accuracy
+              improved by 5%” and started saying “here’s how this insight drives growth.”
+            </p>
+            <p>
+              Today, I’m passionate about AI-driven innovation. Not for the sake of
+              technology—but for what it makes possible. I’m always looking for the next frontier,
+              the next messy dataset, the next question no one has asked yet. Because in data
+              science, the best stories are still waiting to be told.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Education -->
+      <section class="section" id="education" data-reveal>
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Education</h2>
+            <p class="section__kicker">Academic background.</p>
+          </div>
+
+          <article class="card edu-card">
+            <h3 class="edu-card__title">
+              Zagazig National University - Faculty of Computer Science and Information Systems
+            </h3>
+            <p class="edu-card__line">Bachelor of Science (B.Sc.) in Aviation Information</p>
+            <p class="edu-card__meta">Level 4 | Expected Graduation: 2026</p>
+            <p class="edu-card__meta">GPA: 3.5 (Very Good)</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Projects -->
+      <section class="section" id="projects" data-reveal>
+        <div class="container">
+          <div class="section__head section__head--row">
+            <div>
+              <h2 class="section__title">Projects</h2>
+              <p class="section__kicker">A curated set of work (easy to extend).</p>
+            </div>
+            <div class="pill" aria-label="Tip">
+              Add projects in <code>script.js</code> → <code>projectsData</code>
+            </div>
+          </div>
+
+          <div class="grid cards" id="projectsGrid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- 5. Testimonials -->
+      <section class="section" id="feedback" data-reveal>
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Testimonials</h2>
+            <p class="section__kicker">What people say about working with me.</p>
+          </div>
+
+          <div class="grid cards" id="testimonialsGrid"></div>
+        </div>
+      </section>
+
+      <!-- 6. Services & Skills (categories) -->
+      <section class="section" id="services" data-reveal>
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Services &amp; Skills</h2>
+            <p class="section__kicker">Capabilities and technology stack.</p>
+          </div>
+
+          <div class="grid cards" id="servicesGrid"></div>
+        </div>
+      </section>
+
+      <!-- 7. Skills -->
+      <section class="section" id="skills" data-reveal>
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Skills</h2>
+            <p class="section__kicker">Progress indicators animate on scroll.</p>
+          </div>
+
+          <div class="skills" id="skillsList" aria-label="Skill proficiency"></div>
+        </div>
+      </section>
+
+      <!-- 8. Contact -->
+      <section class="section" id="contact" data-reveal>
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Contact Me</h2>
+            <p class="section__kicker">Let’s build something valuable.</p>
+          </div>
+
+          <div class="grid contact-grid">
+            <div class="card contact-card">
+              <h3 class="contact-card__title">Quick actions</h3>
+              <div class="contact-card__actions">
+                <a
+                  class="btn btn--primary"
+                  href="https://wa.me/201022825426"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span class="btn__icon" aria-hidden="true">💬</span>
+                  WhatsApp
+                </a>
+                <a class="btn btn--ghost" href="mailto:nadagamal.ng33@gmail.com">
+                  <span class="btn__icon" aria-hidden="true">✉</span>
+                  Email
+                </a>
+                <a
+                  class="btn btn--ghost"
+                  href="https://www.linkedin.com/in/nada-gamal-831a6025b"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span class="btn__icon" aria-hidden="true">in</span>
+                  LinkedIn
+                </a>
+              </div>
+            </div>
+
+            <div class="card contact-card">
+              <h3 class="contact-card__title">Details</h3>
+              <ul class="contact-list">
+                <li>
+                  <span class="contact-list__label">
+                    <span class="contact-ico" aria-hidden="true">💬</span>
+                    WhatsApp
+                  </span>
+                  <a
+                    class="link"
+                    href="https://wa.me/201022825426"
+                    target="_blank"
+                    rel="noreferrer"
+                    >Message me</a
+                  >
+                </li>
+                <li>
+                  <span class="contact-list__label">
+                    <span class="contact-ico" aria-hidden="true">✉</span>
+                    Email
+                  </span>
+                  <a class="link" href="mailto:nadagamal.ng33@gmail.com"
+                    >nadagamal.ng33@gmail.com</a
+                  >
+                </li>
+                <li>
+                  <span class="contact-list__label">
+                    <span class="contact-ico contact-ico--in" aria-hidden="true">in</span>
+                    LinkedIn
+                  </span>
+                  <a
+                    class="link"
+                    href="https://www.linkedin.com/in/nada-gamal-831a6025b"
+                    target="_blank"
+                    rel="noreferrer"
+                    >View profile</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 9. Footer -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <span>Nada Gamal</span>
+        <span>© <span id="year"></span> Nada Gamal. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <!-- Scroll-to-top button -->
+    <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+      ↑
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
